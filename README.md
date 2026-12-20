@@ -1,46 +1,26 @@
-# Nix for Humanity Website
+# Luminous Nix — historical project website archive
 
-Website for the Luminous Nix project - a natural language interface that makes NixOS accessible to everyone.
+**Archive notice (2026-12-20):** the former `nixforhumanity.org` domain is no longer controlled by Luminous Dynamics. This repository preserves the historical website source on GitHub. It is not the canonical website for an active NixOS product, and the former domain must not be visited or used as a download, installer, redirect or trust endpoint.
 
-**Live site**: [nixforhumanity.org](https://nixforhumanity.org)
+## Current Nix-related work
 
-## About
+- **Nixward:** evidence-bound NixOS management and system transactions — https://github.com/Luminous-Dynamics/nixward
+- **Nix Signature Policy:** deterministic signature authorization and conformance research — https://github.com/Luminous-Dynamics/nix-signature-policy
+- **Luminous Platform:** reproducible and sovereignty-oriented computing infrastructure — https://github.com/Luminous-Dynamics/luminous-platform
+- **Organization:** https://luminousdynamics.io/projects/
 
-This site provides information about Luminous Nix, including:
-- Project overview and features
-- Installation guides
-- User testimonials
-- Links to documentation and downloads
+## Historical source
 
-## Local Development
+The archived site contains earlier Luminous Nix product descriptions, mock terminal examples, performance claims and installation concepts. These are historical materials, not current product guarantees. In particular, figures such as "10,000x faster" must not be repeated as current claims without a reproducible benchmark and a defined baseline.
 
-```bash
-# Serve locally with any static server
-python -m http.server 8000
-# or
-npx serve .
-```
+## Hosting
 
-Then visit `http://localhost:8000`
+The custom-domain `CNAME` file is removed by the migration branch. If the project page is kept enabled, its GitHub Pages project URL is:
 
-## Contributing
+https://luminous-dynamics.github.io/nixforhumanity-org/
 
-1. Fork this repository
-2. Make your changes
-3. Test locally
-4. Submit a pull request
+After this PR merges, verify **Settings → Pages** and clear the old custom-domain setting. Do not configure redirects through `nixforhumanity.org`.
 
-For content updates, edit the HTML/CSS files directly. For major changes, please open an issue first.
+## Contributing and licensing
 
-## Deployment
-
-This site is automatically deployed via GitHub Pages when changes are pushed to the main branch.
-
-## Related
-
-- **Main Project**: [luminous-dynamics/luminous-nix](https://github.com/Luminous-Dynamics/luminous-nix)
-- **Organization**: [Luminous Dynamics](https://github.com/Luminous-Dynamics)
-
-## License
-
-MIT License - See [LICENSE](LICENSE) for details.
+This repository is retained as a historical record. Review the current successor project repositories for active development and their own licenses. This archive's prior MIT statement should not be taken as a license for code in the successor repositories.
